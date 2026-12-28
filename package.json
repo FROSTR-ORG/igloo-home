@@ -10,7 +10,7 @@
     "dev:raw": "vite --host 0.0.0.0 --port 1420 --strictPort",
     "dev": "npm run prepare:workspace && npm run dev:raw",
     "build": "npm run prepare:workspace && npm run build:app",
-    "typecheck:raw": "tsc --noEmit",
+    "typecheck:raw": "tsc --noEmit --incremental",
     "typecheck": "npm run prepare:workspace && npm run typecheck:raw",
     "test:unit:raw": "vitest run",
     "test:unit": "npm run prepare:workspace && npm run test:unit:raw",
